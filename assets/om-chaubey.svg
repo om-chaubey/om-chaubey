@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" role="img" aria-labelledby="title desc">
+  <title id="title">Om Chaubey</title>
+  <desc id="desc">Computer Science and Engineering. An open book drawn in mint on midnight green.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.35" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B2025"/><stop offset="1" stop-color="#123D37"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.1" fill="#A4D9BD" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="194" rx="16" fill="url(#bg)"/>
+  <path d="M580 0h364q16 0 16 16v162q0 16-16 16H580z" fill="url(#grid)"/>
+  <rect x="40" y="45" width="36" height="4" rx="2" fill="#B3ECB5"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="38" y="113" fill="#F3FAF5" font-size="60" font-weight="700" letter-spacing="-2">Om Chaubey</text>
+    <text x="41" y="150" fill="#C5E5D5" font-size="23">Computer Science and Engineering</text>
+  </g>
+  <g transform="translate(675 42)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 20Q55 13 97 37Q139 13 188 20V99Q139 95 97 118Q55 95 6 99Z" fill="#173D3C" stroke="#6DAB96" stroke-width="2.5"/>
+    <path d="M14 10Q56 6 97 29Q138 6 180 10V86Q138 83 97 107Q56 83 14 86Z" fill="#224D46" stroke="#B4E8C4" stroke-width="3"/>
+    <path d="M97 29v78M30 30q28 0 50 12m-50 5q28 0 50 12m-50 5q20 0 36 7" fill="none" stroke="#97CEAE" stroke-width="2.5"/>
+    <path d="m124 39-10 10 10 7m27-24 10 7-10 11m-11-16-8 23" fill="none" stroke="#E1F3BB" stroke-width="3.3"/>
+  </g>
+</svg>
